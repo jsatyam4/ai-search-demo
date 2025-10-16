@@ -1,0 +1,27 @@
+# Node.js dependencies
+node_modules/
+*/node_modules/
+
+# Python cache
+__pycache__/
+*/__pycache__/
+*.pyc
+
+# Uploaded files
+backend/uploads/
+
+# Environment files
+.env
+*.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build outputs  
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
